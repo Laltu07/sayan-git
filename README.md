@@ -1,4 +1,4 @@
 # sayan-git
 my git codes
 <br>
-author -sayan
+author -sayan ghosh
